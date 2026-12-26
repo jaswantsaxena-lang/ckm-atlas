@@ -4,6 +4,8 @@ County and state estimates of albuminuria, PREVENT heart-risk tier changes with 
 
 Author: Jaswant Narendra Saxena, MBA, MAM (ORCID 0009-0001-1721-0501). License: MIT (code); the data files keep their sources' terms (US federal public domain for NHANES, CDC PLACES and Census files).
 
+Archive and citation: Saxena JN. CKM Atlas v1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25669350
+
 Website: the `docs/` folder is the complete static website, served by GitHub Pages at https://jaswantsaxena-lang.github.io/ckm-atlas/.
 
 ## What is estimated
