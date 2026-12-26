@@ -1,0 +1,12 @@
+check,atlas,reference,difference_pct,note
+Eligible adults 30-79 (millions),124.58157049384874,124.58682965372404,-0.004221280764516841,"NHANES 2017-2023, no ASCVD, no lipid therapy (Paper 1)"
+Adults with albuminuria (millions),8.822751151239654,8.642933454732425,2.0805169616198973,"NHANES observed, same population"
+PREVENT tier changes with UACR (millions),10.287674691454276,10.181354649580035,1.0442622375267783,"NHANES observed, same population"
+Albuminuria without diabetes (% of albuminuria),65.54196104123834,66.2119042866523,-1.0118169121274094,NHANES observed
+CKD G3-4 with 5-yr KFRE >=3% (millions),1.8371122578693573,1.8371122578693573,0.0,NHANES 2011-2023 (Paper 2)
+5-year payer savings ($ billions),2.1229822808445196,2.13214,-0.4295083416417581,Paper 1 budget impact: -$2.13 billion nationally
+County diabetes share vs CDC PLACES diabetes (Pearson r),0.9771218196720174,,,Modelled share among eligible 30-79 vs PLACES adults 18+; checks the local adjustment
+County diabetes-or-hypertension share vs PLACES high BP (Pearson r),0.9906022932169453,,,Checks the hypertension adjustment
+Median absolute change in county albuminuria % from local adjustment,0.37798796939686463,,,PLACES-adjusted vs demographics-only; 90th percentile 0.90 points
+Counties without CDC PLACES values (demographics only),188.0,,,Kentucky and Pennsylvania
+"Median 95% interval width, county albuminuria % (points)",1.8774452797243013,,,NHANES sampling only
