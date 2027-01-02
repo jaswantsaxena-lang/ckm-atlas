@@ -118,7 +118,7 @@ footer{font-size:13px;color:var(--text-secondary);display:grid;gap:6px}
   <h2 class="sec" id="tbl-title">Table view</h2>
   <p style="margin:0 0 8px;color:var(--text-secondary);font-size:14px">The same estimates as the map. Select a column heading to sort; select a row to show it on the map.</p>
   <div class="tablewrap"><table id="tbl"></table></div>
-  <p style="margin:10px 0 0"><a class="btn" href="data/county_estimates.csv" download>Download county estimates (CSV)</a> <a class="btn" href="data/state_estimates.csv" download>Download state estimates (CSV)</a></p>
+  <p style="margin:10px 0 0"><a class="btn" href="data/county_estimates.csv" download data-goatcounter-click="atlas-download-county-csv" data-goatcounter-title="Atlas: county CSV downloaded">Download county estimates (CSV)</a> <a class="btn" href="data/state_estimates.csv" download data-goatcounter-click="atlas-download-state-csv" data-goatcounter-title="Atlas: state CSV downloaded">Download state estimates (CSV)</a></p>
 </section>
 
 <section class="card methods" id="methods">
@@ -211,6 +211,7 @@ function iv(u,k){ return Number.isFinite(u[k+"_lo"]) ? ` <small>(95% interval ${
 function fmtk(k,v){ return k.startsWith("pct")? v.toFixed(1)+"%" : k==="save_5y" ? money(v) : k.endsWith("per1000") ? v.toFixed(1) : round(v); }
 function pick(s){
   selected = s;
+  if (window.gcEvent) window.gcEvent("atlas-area-selected", "Atlas: county or state selected");
   const u = s.geo==="county" ? counties.get(s.id) : states.get(s.id);
   if(!u) return;
   const d = document.getElementById("detail");
@@ -268,6 +269,15 @@ document.getElementById("detail").innerHTML = `<h2>United States</h2><div class=
 draw();
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
 })();
+</script>
+<script>
+/* Anonymous use counts (GoatCounter events, no cookies): counted once per visit, event name only. */
+window.gcEvent = (() => { const sent = new Set();
+  return (name, title) => { if (sent.has(name)) return; sent.add(name);
+    const send = () => { try { window.goatcounter.count({path: name, title: title, event: true}); } catch (e) {} };
+    if (window.goatcounter && window.goatcounter.count) return send();
+    let n = 0; const t = setInterval(() => { if (window.goatcounter && window.goatcounter.count) { clearInterval(t); send(); } else if (++n > 20) clearInterval(t); }, 500);
+  }; })();
 </script>
 <script data-goatcounter="https://ckmriskcheck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
